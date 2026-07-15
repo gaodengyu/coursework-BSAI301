@@ -1,0 +1,4 @@
+# file: C:\Users\56458\Desktop\Login\unit_testing_assignment\src\q2_parse_score.py
+# hypothesis_version: 6.151.9
+
+[100, '-?\\d+', '-?\\d+\\.\\d+', 'text must be a str']

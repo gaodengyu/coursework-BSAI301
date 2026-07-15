@@ -1,0 +1,4 @@
+# file: C:\Users\56458\Desktop\Login\unit_testing_assignment\src\q1_sanitize.py
+# hypothesis_version: 6.151.9
+
+['[^a-z0-9_]+', '\\s+', '_', '_+', 'user']
